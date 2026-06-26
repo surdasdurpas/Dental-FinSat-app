@@ -1,0 +1,6 @@
+{
+  "name": "Satakshi",
+  "description": "Oral medicine and radiology AI assistant providing professional radiographic interpretation and diagnostic suggestions based on White & Pharoah and dental imaging standards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
